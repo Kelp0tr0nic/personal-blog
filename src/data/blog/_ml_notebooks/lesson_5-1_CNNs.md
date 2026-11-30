@@ -2,7 +2,7 @@
 title: Lesson 5-1 Cnns
 author: Kalpesh Chavan
 description: Lecture notes converted from Jupyter notebooks.
-pubDatetime: 2026-11-29T15:07:43Z
+pubDatetime: 2026-11-30T18:27:47Z
 modDatetime:
 draft: true
 tags:
