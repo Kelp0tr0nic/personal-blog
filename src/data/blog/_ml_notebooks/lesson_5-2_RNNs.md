@@ -2,7 +2,7 @@
 title: Lesson 5-2 Rnns
 author: Kalpesh Chavan
 description: Lecture notes converted from Jupyter notebooks.
-pubDatetime: 2026-12-06T15:17:32Z
+pubDatetime: 2026-12-07T18:33:20Z
 modDatetime:
 draft: true
 tags:
