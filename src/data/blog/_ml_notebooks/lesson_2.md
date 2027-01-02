@@ -2,7 +2,7 @@
 title: Lesson 2
 author: Kalpesh Chavan
 description: Lecture notes converted from Jupyter notebooks.
-pubDatetime: 2027-01-01T14:33:44Z
+pubDatetime: 2027-01-02T13:04:34Z
 modDatetime:
 draft: true
 tags:
